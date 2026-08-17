@@ -24,10 +24,12 @@ In this assignment, you will be building and styling a **Spotify-style Music Pla
 Use the previous assignment to see the patterns for how to structure your page and how to use flexbox/grid to style the page.
 
 **What's Provided:**
+
 - Empty HTML file (`index.html`)
 - CSS reset (`style.css`)
 
 **Your Task:**
+
 - Build the entire HTML content and structure
 - Write CSS to match the design specifications
 - Use CSS Grid and Flexbox for the appropriate sections
@@ -39,6 +41,7 @@ Use the previous assignment to see the patterns for how to structure your page a
 3. Refresh the browser frequently to see your changes
 
 **Tips:**
+
 - Use your browser's Developer Tools (right-click > Inspect) to debug CSS issues
 - Resize your browser window to test responsive behavior
 - If a style isn't working, check for typos and missing semicolons!
@@ -54,13 +57,14 @@ Use the spec diagram below and the following style guide to build your page.
 Before you start coding, take a moment to analyze the design:
 
 **HTML Structure:**
+
 - What are the main sections of this page? How can you use semantic elements (`header`, `main`, `footer`, `section`, `nav`) to structure your HTML?
 - What repeating patterns do you see? Use lists (`ul`, `li`) to represent them.
 
 **Layout Strategy:**
+
 - Where do you see elements arranged in a single row or column? These are good candidates for **Flexbox**.
 - Where do you see elements arranged in a two-dimensional grid pattern (rows AND columns)? These are good candidates for **CSS Grid**.
-
 
 ### Style Guide
 
@@ -116,6 +120,7 @@ Color values can be: named colors (`red`, `blue`), hex codes (`#FF5733`), or RGB
 | `border-radius`                                              | Rounds corners               | `border-radius: 8px;`             |
 
 **Shorthand for padding/margin:**
+
 - `padding: 10px;` → all sides
 - `padding: 10px 20px;` → top/bottom, left/right
 
@@ -151,11 +156,11 @@ a:hover {
 
 ### Grid
 
-| Property                | What It Does                     | Example                             |
-| ----------------------- | -------------------------------- | ----------------------------------- |
-| `display: grid`         | Makes the element a grid         | `display: grid;`                    |
-| `grid-template-columns` | Defines column sizes             | `grid-template-columns: 1fr 1fr;`   |
-| `gap`                   | Space between grid items         | `gap: 20px;`                        |
+| Property                | What It Does             | Example                           |
+| ----------------------- | ------------------------ | --------------------------------- |
+| `display: grid`         | Makes the element a grid | `display: grid;`                  |
+| `grid-template-columns` | Defines column sizes     | `grid-template-columns: 1fr 1fr;` |
+| `gap`                   | Space between grid items | `gap: 20px;`                      |
 
 **The `fr` unit** divides available space into fractions. `1fr 1fr 1fr` creates 3 equal columns.
 
@@ -175,6 +180,7 @@ a:hover {
 ## Submission
 
 When you are finished:
+
 1. Save all your files
 2. Commit your changes with a descriptive message
 3. Push to your repository
