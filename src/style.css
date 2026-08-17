@@ -15,5 +15,174 @@ ul {
 img {
   width: 100%;
 }
-
 /* Add your styles below */
+:root {
+  --background-color-dark: #000000;
+  --background-color-grey: #1e1e1e;
+  --color-green: #1db954;
+  --color-white: #ffffff;
+}
+
+#logo-img {
+width: 120px;
+padding: 30px;
+}
+
+header {
+  background-color: var(--background-color-dark);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  position: relative;
+}
+
+#main-header {
+  color: var(--color-green);
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+p {
+  color: var(--color-white);
+  font-weight: bold;
+}
+
+h2 {
+color: var(--color-white);
+}
+
+body {
+background-color: var(--background-color-grey);
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#nav {
+  display: flex;
+  padding: 30px;
+  gap: 30px;
+}
+
+.nav-link {
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: var(--color-green);
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+main h2 {
+  font-size: 1.5rem;
+  color: var(--color-green);
+  margin-bottom: 20px;
+  margin-top: 40px;
+}
+
+.playlists-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+
+.playlists-grid li {
+  background-color: var(--background-color-dark);
+  padding: 8px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.playlist-imgs {
+  width: 100px;
+  min-width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.album-imgs {
+  width: 180px;
+  min-width: 180px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.albums-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.albums-grid li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background-color: var(--background-color-dark);
+  padding: 15px;
+  border-radius: 8px;
+  width: 100%;
+}
+
+.albums-grid .album-imgs {
+  width: 100%;
+  min-width: unset;
+  height: 140px;
+  object-fit: contain;
+  background-color: var(--background-color-dark);
+}
+
+.artist {
+  font-size: 0.9rem;
+  color: var(--color-white);
+  font-weight: normal;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+.green-footer {
+  color: var(--color-green);
+}
+
+@media (min-width: 600px) {
+  .playlists-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .albums-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .albums-grid .album-imgs {
+    height: 160px;
+  }
+}
+
+@media (min-width: 900px) {
+  .playlists-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .albums-grid {
+    grid-template-columns: repeat(4, 180px);
+  }
+
+  .albums-grid li {
+    width: 180px;
+  }
+
+  .albums-grid .album-imgs {
+    height: 180px;
+  }
+}
